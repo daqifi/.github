@@ -28,7 +28,8 @@ dotnet add package Daqifi.Core   # .NET
 
 - **[DAQiFi Python](https://github.com/daqifi/daqifi-python-core)**: the Python library, with notebooks, Home Assistant and Node-RED.
 - **[DAQiFi Core](https://github.com/daqifi/daqifi-core)**: the .NET SDK, and an [MCP server](https://github.com/daqifi/daqifi-core/tree/main/src/Daqifi.Mcp) that lets an AI assistant work with a Nyquist.
-- **[DAQiFi for LabVIEW](https://github.com/daqifi/daqifi-labview)**: VIs for LabVIEW.
+- **[DAQiFi for LabVIEW](https://github.com/daqifi/daqifi-labview)**: a module for the Python Node, and VIs.
+- **[DAQiFi for MATLAB](https://github.com/daqifi/daqifi-matlab)** (beta): read, record and stream in MATLAB, and open recordings.
 
 Every Nyquist also speaks SCPI, the command language of lab instruments, so any program that can open a serial port or a TCP
 socket can use it. The [SCPI reference](https://github.com/daqifi/daqifi-nyquist-firmware/wiki/01-SCPI-Interface) has the
